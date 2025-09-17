@@ -1,0 +1,7 @@
+eclipse.preferences.version=1
+encoding//kernel/init.c=UTF-8
+encoding//kernel/noyau.c=UTF-8
+encoding//kernel/noyau.h=UTF-8
+encoding//kernel/vectors.S=UTF-8
+encoding/<project>=UTF-8
+encoding/noyaufil.c=UTF-8
