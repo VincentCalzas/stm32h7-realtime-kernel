@@ -81,4 +81,11 @@ void gpio_write(int gpio, int pin, int value);
 
 int gpio_read(int gpio, int pin);
 
+// --- Fonctions issues de MI11-Projet_1 (accès par lettre de port) ---
+void gpio_init_letter(char port);
+void gpio_mode_letter(char port, int bit, int dir);
+void gpio_set_letter(char port, int n, int value);
+int  gpio_get_letter(char port, int bit);
+void gpio_toggle_letter(char port, int bit);
+
 #endif /* STM_GPIO_H_ */
